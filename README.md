@@ -1,16 +1,20 @@
 # Coding School Portfolio
 
-A responsive, single-page portfolio website starter built with plain HTML, CSS, and JavaScript. No build tools or dependencies are required.
+A responsive single-page portfolio website built with plain HTML, CSS, and JavaScript, plus two Visual Studio C++ projects. The website has no build tools or dependencies.
 
-## Make it yours
+## Projects
 
-1. Open `index.html` and replace **Your Name**, the intro, About section, project titles/descriptions, and skill list with your own information.
-2. Replace each `https://github.com/your-username` and LinkedIn placeholder with your actual profile or project links.
-3. Replace `hello@example.com` with an email address you want to share publicly.
-4. Update the `YN` initials in the header and footer.
-5. Edit `styles.css` to change the colors, typography, or layout.
+- [Lab 7 — Business Manager](projects/lab-7): C++ classes for a business, owner, and employees, using inheritance and operator overloading.
+- [Lab 8 — Tool Polymorphism](projects/lab-8): a C++ console program demonstrating an abstract base class and runtime polymorphism.
 
-The project cards are placeholders; swap their titles, descriptions, tags, and links for real work before sharing the portfolio.
+The project folders include their Visual Studio solution and source files. Generated build/debug files and Visual Studio caches are not included.
+
+## Make the portfolio yours
+
+1. In `index.html`, replace **Your Name**, the intro, About section, and initials with your information.
+2. Replace the placeholder email, GitHub, and LinkedIn links with your own.
+3. Edit the project cards and skills to reflect the work you want to showcase.
+4. Customize colors and layout in `styles.css`.
 
 ## Preview locally
 
