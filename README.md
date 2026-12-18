@@ -1,6 +1,6 @@
 # Coding School Portfolio
 
-A responsive single-page portfolio website built with plain HTML, CSS, and JavaScript, plus two Visual Studio C++ projects. The website has no build tools or dependencies.
+A collection of code and projects I completed independently while studying cybersecurity. This repository includes two C++ projects and a responsive portfolio website built with HTML, CSS, and JavaScript.
 
 ## Projects
 
