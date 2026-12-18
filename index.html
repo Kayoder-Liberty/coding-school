@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131c">
+  <meta name="description" content="A personal portfolio showcasing projects, skills, and ways to get in touch.">
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Your Name, home">YN<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <p class="eyebrow"><span class="status-dot"></span> Available for opportunities</p>
+      <h1>Hi, I’m <span class="accent">Your Name.</span><br>I build things for the web.</h1>
+      <p class="hero-copy">I’m a budding developer who enjoys turning ideas into thoughtful, useful digital experiences. This is where I share what I’m learning and building.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+        <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-note"><span>01 / PORTFOLIO</span><span>DESIGNED TO GROW WITH ME</span></div>
+    </section>
+
+    <section class="section-wrap content-section" id="about">
+      <div class="section-heading"><p class="eyebrow">A little about me</p><span class="section-number">01</span></div>
+      <div class="about-grid">
+        <h2>Curious by nature.<br><span class="muted">Developer in progress.</span></h2>
+        <div class="about-copy">
+          <p>I’m learning to create clean, accessible websites and applications. I like solving problems, trying new tools, and getting a little better with every project.</p>
+          <p>When I’m not coding, you’ll find me exploring new ideas and planning what to build next. I’m currently open to learning opportunities and collaborations.</p>
+          <a class="text-link" href="#contact">A bit more? Let’s talk <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">Selected work</p><span class="section-number">02</span></div>
+      <div class="section-title-row"><h2>Projects I’m proud of.</h2><p>Replace these starter cards with your own work.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-card-one">
+          <div class="project-art art-one"><span class="art-label">01 / WEB</span><div class="mock-window"><span></span><span></span><span></span><div class="mock-lines"></div></div></div>
+          <div class="project-info"><div><h3>Project One</h3><p>A short sentence about what you made and what you learned.</p></div><a href="https://github.com/your-username" aria-label="View Project One source on GitHub">↗</a></div>
+          <div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card project-card-two">
+          <div class="project-art art-two"><span class="art-label">02 / DESIGN</span><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit-core">02</div></div>
+          <div class="project-info"><div><h3>Project Two</h3><p>Describe a small app, design, or experiment you built.</p></div><a href="https://github.com/your-username" aria-label="View Project Two source on GitHub">↗</a></div>
+          <div class="tag-row"><span>Replace</span><span>these</span><span>tags</span></div>
+        </article>
+        <article class="project-card project-card-three">
+          <div class="project-art art-three"><span class="art-label">03 / EXPERIMENT</span><div class="type-art">MAKE<br><span>IT</span><br>WORK<span class="type-star">✳</span></div></div>
+          <div class="project-info"><div><h3>Project Three</h3><p>Share the goal, the result, or a favorite detail.</p></div><a href="https://github.com/your-username" aria-label="View Project Three source on GitHub">↗</a></div>
+          <div class="tag-row"><span>Your</span><span>tools</span><span>here</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">What I’m learning</p><span class="section-number">03</span></div>
+      <div class="skills-grid"><h2>Tools &amp; technologies.</h2><div class="skills-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git &amp; GitHub</span><span>Responsive design</span><span>Problem solving</span></div></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <div><p class="eyebrow">Have a project in mind?</p><h2>Let’s make<br><span class="accent">something good.</span></h2></div>
+        <div class="contact-links"><a class="button button-primary" href="mailto:hello@example.com">Email me <span aria-hidden="true">↗</span></a><a href="https://github.com/your-username">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/your-username">LinkedIn <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap"><a class="wordmark" href="#home">YN<span>.</span></a><p>Made with curiosity and a little bit of code.</p><p>© <span id="year"></span> Your Name</p></footer>
+</body>
+</html>
