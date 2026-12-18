@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CSIS112 Lab 7 Inheritance and Operator Overloading Assignment", "CSIS112 Lab 7 Inheritance and Operator Overloading Assignment\CSIS112 Lab 7 Inheritance and Operator Overloading Assignment.vcxproj", "{849D5CE2-607A-4298-BE64-C04720B385A1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{849D5CE2-607A-4298-BE64-C04720B385A1}.Debug|x64.ActiveCfg = Debug|x64
+		{849D5CE2-607A-4298-BE64-C04720B385A1}.Debug|x64.Build.0 = Debug|x64
+		{849D5CE2-607A-4298-BE64-C04720B385A1}.Debug|x86.ActiveCfg = Debug|Win32
+		{849D5CE2-607A-4298-BE64-C04720B385A1}.Debug|x86.Build.0 = Debug|Win32
+		{849D5CE2-607A-4298-BE64-C04720B385A1}.Release|x64.ActiveCfg = Release|x64
+		{849D5CE2-607A-4298-BE64-C04720B385A1}.Release|x86.ActiveCfg = Release|Win32
+		{849D5CE2-607A-4298-BE64-C04720B385A1}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7401DD4A-8514-4232-8D20-58714CB1120A}
+	EndGlobalSection
+EndGlobal
