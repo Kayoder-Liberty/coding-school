@@ -11,6 +11,16 @@ Employee::Employee() : Person()
     hireDate = Date(1, 1, 1900);
 }
 
+// Parameter - List:
+// First Name
+// Last Name
+// Birthdate(Date)
+// City
+// State
+// Department
+// Position
+// Annual Salary
+// Hire Date(Date)
 Employee::Employee(std::string f, std::string l, Date b, std::string c, std::string s,
     std::string dept, std::string pos, double sal, Date h)
     : Person(f, l, b, c, s)

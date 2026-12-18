@@ -18,15 +18,18 @@ public:
     Person();
     Person(std::string, std::string, Date, std::string, std::string);
     ~Person();
+
     void setFirstName(std::string);
     void setLastName(std::string);
     void setBirthdate(Date);
     void setCity(std::string);
     void setState(std::string);
+
     std::string getFirstName() const;
     std::string getLastName() const;
     Date getBirthdate() const;
     std::string getCity() const;
     std::string getState() const;
+
     std::string createFullName() const;
 };

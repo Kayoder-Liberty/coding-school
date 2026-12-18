@@ -2,7 +2,7 @@
 // Purpose: Implements owner-specific functionality.
 
 #include "Owner.h"
-#include <iomanip>
+#include <iomanip>   //for fixed and setprecision so my output doesnt show "1e+06" in my output on the Value of compenstation
 
 Owner::Owner() : Person()
 {
@@ -11,6 +11,15 @@ Owner::Owner() : Person()
     compensation = 0;
 }
 
+// Parameter - List:
+// First Name
+// Last Name
+// Birthdate(Date)
+// City
+// State
+// Business Title
+// Ownership Established Date
+// Compensation Package Value
 Owner::Owner(std::string f, std::string l, Date b, std::string c, std::string s,
     std::string t, Date o, double comp)
     : Person(f, l, b, c, s)
@@ -21,9 +30,11 @@ Owner::Owner(std::string f, std::string l, Date b, std::string c, std::string s,
 }
 
 Owner::~Owner() {}
+
 void Owner::setTitle(std::string t) { title = t; }
 void Owner::setOwnership(Date d) { ownershipEstablished = d; }
 void Owner::setCompensation(double c) { compensation = c; }
+
 std::string Owner::getTitle() const { return title; }
 Date Owner::getOwnershipDate() const { return ownershipEstablished; }
 double Owner::getCompensation() const { return compensation; }
